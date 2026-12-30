@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HANASO プライバシーポリシー</title>
+  <style>
+    :root { color-scheme: light dark; --paper:#f6f3ec; --ink:#2d3a40; --quiet:#6b7a80; --ocean:#3f7f96; --card:#eeebe4; }
+    @media (prefers-color-scheme: dark) { :root { --paper:#14202a; --ink:#e6ecec; --quiet:#9fb0b6; --ocean:#7fb6c8; --card:#1c2b36; } }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; line-height:1.9; }
+    main { max-width: 680px; margin: 0 auto; padding: 48px 22px 72px; }
+    .brand { font-weight:300; letter-spacing:.35em; font-size:1.6rem; margin:0; }
+    h1 { font-weight:500; font-size:1.35rem; margin: 28px 0 6px; }
+    h2 { font-weight:500; font-size:1.08rem; margin: 36px 0 8px; padding-bottom:6px; border-bottom:1px solid color-mix(in srgb, var(--quiet) 35%, transparent); }
+    p, li { font-size: .98rem; }
+    .meta { color: var(--quiet); font-size:.88rem; margin-top:0; }
+    ul { padding-left: 1.3em; }
+    li { margin: 4px 0; }
+    .contact { background: var(--card); border-radius: 14px; padding: 14px 18px; margin-top: 10px; }
+    a { color: var(--ocean); }
+    footer { margin-top: 48px; color: var(--quiet); font-size: .85rem; }
+    footer a { margin-right: 1.2em; }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">HANASO</p>
+  <h1>プライバシーポリシー</h1>
+  <p class="meta">制定日：2026年12月31日</p>
+
+  <p>HANASO（以下「本アプリ」）は、声だけで見知らぬ相手と5分間つながる、匿名の音声通話アプリです。本アプリの運営者（以下「運営者」）は、利用者のプライバシーを大切にし、以下のとおり情報を取り扱います。</p>
+
+  <h2>1. 取得する情報</h2>
+  <p>本アプリは、アカウント登録を必要とせず、氏名・メールアドレス・電話番号・位置情報を取得しません。</p>
+  <ul>
+    <li><strong>端末内に保存するランダムな識別情報</strong>：相手探しと、ブロックした相手との再マッチを防ぐために、本アプリがランダムに生成した識別情報をiPhoneのキーチェーンに保存し、受付サーバーへ送信します。この情報から個人を特定することはできません。相手にこの情報が見えることもありません。</li>
+    <li><strong>通話ごとの仮名と一時的なID</strong>：通話のたびに「なぎ」「そら」などの仮名が割り当てられ、音声通話サービスには毎回新しく作られる一時的なIDだけが渡されます。</li>
+    <li><strong>通話音声</strong>：通話中の音声は、音声通話サービス（LiveKit）を経由して相手に届きます。本アプリおよび運営者は、通話音声を録音・保存しません。</li>
+    <li><strong>通報・ブロックの記録</strong>：通報があった場合は、通報理由（選択式）、日時、通報した側とされた側の識別情報（ハッシュ化したもの）を保存します。ブロックした場合は、両者の識別情報（ハッシュ化したもの）を保存します。音声や自由入力の内容は保存しません。</li>
+    <li><strong>端末内の設定</strong>：同意の状態、デモモード、効果音などの設定は、利用者の端末内にのみ保存されます。</li>
+    <li><strong>マイク</strong>：実際の音声通話を行うときだけ、マイクの使用許可をお願いします。デモモードではマイクを使いません。</li>
+  </ul>
+
+  <h2>2. 利用目的</h2>
+  <ul>
+    <li>同じテーマを選んだ利用者同士をマッチングするため</li>
+    <li>通話時間の管理と、通話の開始・終了のため</li>
+    <li>通報への対応と、ブロックした相手との再マッチを防ぐため</li>
+    <li>安心して使える場を維持するため</li>
+  </ul>
+
+  <h2>3. 保存期間</h2>
+  <ul>
+    <li>マッチング待ちや通話中の状態は、受付サーバーのメモリ上で扱います。</li>
+    <li>通話終了後の参加情報は、通話後の通報に対応するため最大約24時間保持し、その後削除されます。</li>
+    <li>通報・ブロックの記録は、安全対策のために必要な期間保存し、不要になった時点で削除します。</li>
+  </ul>
+
+  <h2>4. 外部サービス</h2>
+  <ul>
+    <li><strong>LiveKit</strong>：通話音声の中継に利用します。音声は通信中に暗号化されます。</li>
+    <li><strong>Google Cloud（Cloud Run）</strong>：受付サーバー（マッチング）の運用に利用します。サーバーは日本（東京リージョン）で運用します。</li>
+    <li><strong>Apple</strong>：アプリの配信に伴い、Appleのプライバシーポリシーに従って情報が扱われることがあります。</li>
+  </ul>
+  <p>運営者は、法令に基づく場合を除き、取得した情報を第三者に販売・提供しません。広告やトラッキングのための利用も行いません。</p>
+
+  <h2>5. 同意の取り消しと削除のご相談</h2>
+  <p>本アプリの「設定」から、いつでも同意を取り消せます。マイクの許可は、iPhoneの「設定」から変更できます。保存された記録の削除をご希望の場合は、下記の窓口までご連絡ください。匿名の仕組みのため、ご本人の記録を特定できない場合があります。</p>
+
+  <h2>6. 対象年齢</h2>
+  <p>本アプリは18歳以上の方を対象としています。</p>
+
+  <h2>7. 改定</h2>
+  <p>本ポリシーは、必要に応じて改定することがあります。重要な変更がある場合は、本ページでお知らせします。</p>
+
+  <h2>8. お問い合わせ</h2>
+  <div class="contact">
+    <p>HANASO 運営者<br>
+    メール：<strong>hanaso10123111@gmail.com</strong></p>
+  </div>
+
+  <footer>
+    <a href="support.html">サポート</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+  </footer>
+</main>
+</body>
+</html>
